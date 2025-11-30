@@ -1,0 +1,344 @@
+{
+  "heading": "Math_Assess_SE6M7",
+  "topics": [
+    {
+      "heading": "ASSESSMENT",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "In a town of 180 families:<br>108 families have dogs,<br>¼ of the dog owners also have birds,<br>42 families have neither dogs nor birds.<br>How many families have only birds?",
+    "options": [
+      { "text": "27" },
+      { "text": "30" },
+      { "text": "33" },
+      { "text": "36" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "In a company survey, 75% of employees said they like tea, and 65% said they like coffee. If 10% said they like neither, what percentage like both tea and coffee?",
+    "options": [
+      { "text": "40%" },
+      { "text": "45%" },
+      { "text": "50%" },
+      { "text": "55%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "In a class survey, employees were categorized based on whether they play an instrument, are good at math, and their gender.<br><img width='35%' src='./assests/images/1.png'><br>Which number represents women who play an instrument and are good at math?",
+    "options": [
+      { "text": "2" },
+      { "text": "4" },
+      { "text": "6" },
+      { "text": "7" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "A snack shop sells 6 energy bars. The average price is <b>$3.10</b>. Two bars cost <b>$3.80</b> and <b>$2.50</b>, and the remaining bars all have the same price. What is the price of each remaining bar?",
+    "options": [
+      { "text": "$2.095" },
+      { "text": "$3.025" },
+      { "text": "$3.015" },
+      { "text": "$3.075" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "The average weight lifted by 8 athletes is <b>120 kg</b>. A ninth athlete joins and lifts <b>170 kg</b>. What happens to the mean?",
+    "options": [
+      { "text": "The mean decreases" },
+      { "text": "The mean stays the same" },
+      { "text": "The mean increases" },
+      { "text": "The mean becomes impossible to determine" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "A school conducted a workshop where 10 students submitted project-quality ratings.<br>The average rating was 70%.<br>A week later, one more student submitted their project rating, and the new average for all 11 students became 72%.<br>What rating did the last student receive?",
+    "options": [
+      { "text": "86%" },
+      { "text": "88%" },
+      { "text": "90%" },
+      { "text": "92%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "Three values a, b, and c satisfy:<br>The mean of <b>a</b> and <b>b</b> is <b>18</b><br>The mean of <b>a</b> and <b>c</b> is <b>20</b><br>The mean of <b>b</b> and <b>c</b> is <b>16</b><br>What are the values of a, b, and c?",
+    "options": [
+      { "text": "a = 22, b = 14, c = 18" },
+      { "text": "a = 22, b = 14, c = 20" },
+      { "text": "a = 21, b = 14, c = 18" },
+      { "text": "a = 22, b = 13, c = 18" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Four different whole numbers w, x, y and z are arranged in ascending order (w < x < y < z).<br>There are seven cards with these numbers shown as follows:<br><img width='40%' src='./assests/images/3.png'><br><b>mode</b> of the numbers is 3<br><b>median</b> is 4<br><b>range</b> is 6<br>What are the values of w, x, y and z?",
+    "options": [
+      { "text": "w = 3, x = 4, y = 5, z = 9" },
+      { "text": "w = 4, x = 5, y = 4, z = 6" },
+      { "text": "w = 3, x = 9, y = 3, z = 4" },
+      { "text": "w = 3, x = 5, y = 4, z = 8" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Liam takes the bus to his music class every day for a week. Consider these events:<br><b>X:</b> Liam misses the bus on Wednesday.<br><b>Y:</b> Liam misses the bus on Wednesday but catches it on all other days.<br><b>Z:</b> Liam misses the bus on both Wednesday and Thursday.<br>Which event is least likely?",
+    "options": [
+      { "text": "X" },
+      { "text": "Y" },
+      { "text": "Z" },
+      { "text": "They are all equally likely" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "This spinner has an outer ring divided into some sections. The inner ring is also divided into equal sections.<br><img width='30%' src='./assests/images/4.png'><br>What is the probability of getting a 7?",
+    "options": [
+      { "text": "⅛" },
+      { "text": "⅕" },
+      { "text": "⅜" },
+      { "text": "¼" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Some tickets are numbered <b>400 to 699</b>. What is the probability that a randomly chosen ticket has a <b>hundreds digit of 5</b>?",
+    "options": [
+      { "text": "¼" },
+      { "text": "⅛" },
+      { "text": "⅓" },
+      { "text": "⅖" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Noah has pants in 4 colours (black, blue, grey, brown) and shirts in 3 colours (white, green, black). He picks one pant and one shirt at random. What is the probability that <b>neither item is black</b>?",
+    "options": [
+      { "text": "25%" },
+      { "text": "50%" },
+      { "text": "75%" },
+      { "text": "85%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Zara has white, purple, orange, and teal buttons. Probabilities:<br>• P(white)=0.15<br>• P(purple)=0.25<br>• There are <b>twice as many orange buttons as white.</b><br>What is the probability of selecting a <b>teal</b> button?",
+    "options": [
+      { "text": "30%" },
+      { "text": "35%" },
+      { "text": "55%" },
+      { "text": "65%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Mia has 6 green marbles and some yellow marbles in a jar.<br>If the probability of picking a yellow marble is one-third the probability of picking a green marble, how many yellow marbles are there?",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "A fisherman was asked how many fish he caught. He replied that all were salmon except eight, all were trout except eight, and all were carp except eight. How many fish did he catch in total?",
+    "options": [
+      { "text": "9" },
+      { "text": "11" },
+      { "text": "12" },
+      { "text": "18" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "Meena divides a chocolate bar into two halves. She cuts one half into smaller equal pieces. Each piece weighs 25 grams. If she has nine pieces total, what was the weight of the original chocolate bar?",
+    "options": [
+      { "text": "300 grams" },
+      { "text": "350 grams" },
+      { "text": "450 grams" },
+      { "text": "400 grams" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "A survey recorded the number of hours employees exercised per week, shown in a line plot.<br><img width='40%' src='./assests/images/5.png'><br>If the total number of employees surveyed was 78, how many dots should be placed at 4 hours?",
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "A double bar graph shows the average monthly rainfall (in inches) for five cities in 2022 and 2023 as follows:<br><img width='40%' src='./assests/images/6.png'><br>Liam claims that Phoenix had the highest percentage increase in rainfall from 2022 to 2023. Is he correct?",
+    "options": [
+      { "text": "Yes, Phoenix had the highest percentage increase." },
+      { "text": "No, Portland had the highest percentage increase." },
+      { "text": "No, Atlanta also had the same percentage increase." },
+      { "text": "No, Denver had the highest percentage increase." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Liam is tracking how many smoothies his shop sold over three days.<br><img width='30%' src='./assests/images/7.png'><br>He wants to make a picture graph using these symbols:<br><img width='30%' src='./assests/images/8.png'><br>He will not draw any fractions other than a half.<br>He is considering two possible keys:<br><img width='30%' src='./assests/images/9.png'>",
+    "options": [
+      { "text": "None of them" },
+      { "text": "Key A only" },
+      { "text": "Key B only" },
+      { "text": "Both Key A and Key B" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "A gym tracks the number of people using treadmills per day for 30 days. The data is displayed in a bar graph (not shown).<br>The incomplete frequency table is shown below:<br><img width='35%' src='./assests/images/10.png'><br>From the bar graph, the trainer also noticed that:<br>The tallest bar in the graph represents the range 15–19 users.<br>Find the highest possible value for the range 25–29.",
+    "options": [
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+   {
+    "questionNo": 21,
+    "question": "The two box-and-whisker plots show the scores of Subject A and Subject B.<br><img width='40%' src='./assests/images/11.png'><br>Which of the following statements is incorrect?",
+    "options": [
+      { "text": "On average, students scored higher in Subject A than in Subject B." },
+      { "text": "The highest score in Subject A was greater than the highest score in Subject B." },
+      { "text": "The lowest score in Subject A was lower than the lowest score in Subject B." },
+      { "text": "Subject B had greater score variability than Subject A." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 22,
+    "question": "In a survey of 100 people, 60 liked Action movies, 25 liked both Action and Comedy, and 15 liked neither.<br>If a person liked Comedy, what is the probability they did NOT like Action?",
+    "options": [
+      { "text": "50%" },
+      { "text": "65%" },
+      { "text": "75%" },
+      { "text": "80%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "A machine has a 0.4 probability of producing a defective item.<br>If two items are tested, what is the probability that exactly one is defective?",
+    "options": [
+      { "text": "0.24" },
+      { "text": "0.32" },
+      { "text": "0.48" },
+      { "text": "0.56" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": "A company has 5 analysts and 7 engineers.<br>The manager randomly picks one employee for Report Writing, one for Data Review, and one for Quality Check.<br>What is the probability that all three chosen are engineers?",
+    "options": [
+      { "text": "7/44" },
+      { "text": "1/20" },
+      { "text": "7/24" },
+      { "text": "1/18" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "A box contains 12 high-quality parts and 8 low-quality parts.<br>One part is selected and replaced each time.<br>If the process is repeated 400 times, how many low-quality parts are expected?",
+    "options": [
+      { "text": "120" },
+      { "text": "140" },
+      { "text": "150" },
+      { "text": "160" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 26,
+    "question": "A player draws three cards one after another from a standard deck of 52 without replacement.<br>What is the probability that all three cards are face cards?",
+    "options": [
+      { "text": "11/885" },
+      { "text": "1/110" },
+      { "text": "22/5525" },
+      { "text": "11/1105" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 27,
+    "question": "A shopkeeper has a certain number of toys. If he packs them in bundles of 4, 5, 6 or 8, he is left with 2 toys. But if he packs them in bundles of 11, he has no toy left.\nWhat is the number of toys he may have?",
+    "options": [
+      { "text": "145" },
+      { "text": "161" },
+      { "text": "242" },
+      { "text": "289" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "question": "A cube has side length 6 cm.<br>Its entire outer surface is painted blue.<br>It is then cut into 216 smaller cubes of side 1 cm.<br>How many small cubes have at least one face painted?",
+    "options": [
+      { "text": "152" },
+      { "text": "180" },
+      { "text": "206" },
+      { "text": "216" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": "Six people are sitting in a circle facing to the centre of the circle. They are Paul, Qiana, Raj, Sehar, Taha and Vinay. Taha is not between Qiana and Sehar but some other one. Paul is next to the left of Vinay. Raj is 4th to the right of Paul.<br>Which of the following statement is not true?",
+    "options": [
+      { "text": "Raj is second to the left of Taha" },
+      { "text": "Sehar is just next to the right to Raj" },
+      { "text": "Taha is just next to the right of Vinay" },
+      { "text": "Paul is second to the right of Raj" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 30,
+    "question": "A man rode his bicycle northwards, then turned right and rode one km and again turned right and rode 3 km. He found himself exactly 1 km east of his starting point. How far did he ride northwards initially?",
+    "options": [
+      { "text": "1 km" },
+      { "text": "2 km" },
+      { "text": "3 km" },
+      { "text": "5 km" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+
+    }
+  ]
+}
