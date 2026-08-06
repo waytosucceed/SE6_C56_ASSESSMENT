@@ -228,7 +228,7 @@
     "questionNo": 21,
     "question": "The two box-and-whisker plots show the scores of Subject A and Subject B.<br><img width='40%' src='./assests/images/11.png'><br>Which of the following statements is incorrect?",
     "options": [
-      { "text": "On average, students scored higher in Subject A than in Subject B." },
+      { "text": "On average, students scored higher in Subject B than in Subject A." },
       { "text": "The highest score in Subject A was greater than the highest score in Subject B." },
       { "text": "The lowest score in Subject A was lower than the lowest score in Subject B." },
       { "text": "Subject B had greater score variability than Subject A." }
